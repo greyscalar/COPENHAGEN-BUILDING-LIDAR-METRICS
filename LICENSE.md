@@ -1,24 +1,25 @@
-Derived building metrics table
-------------------------------
-The Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)
-license applies ONLY to the derived building metrics table provided as:
+1. Derived building metrics
 
-- building_metrics_copenhagen.csv
+The derived building metrics table provided as:
 
+  building_metrics_copenhagen.csv
+
+is licensed under the Creative Commons Attribution–NonCommercial 4.0
+International License (CC BY-NC 4.0).
+
+License text:
 https://creativecommons.org/licenses/by-nc/4.0/
 
 
-Building footprint geometry and source-derived vector data
-----------------------------------------------------------
-Any building footprint geometry or source-derived vector data included in this
-repository (including data packaged in copenhagen.zip) is licensed separately
-under:
+2. Building footprint vector data (source attribution)
 
-Creative Commons Attribution 4.0 International (CC BY 4.0)
+Contains data from INSPIRE Buildings, Denmark, published by
+Dataforsyningen / Klimadatastyrelsen.
 
+This source data is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+License text:
 https://creativecommons.org/licenses/by/4.0/
-
-As specified in the SOURCE DATA section of the README and by the original data
-providers (INSPIRE Buildings, Denmark; Klimadatastyrelsen / Dataforsyningen).
 
 Modifications were made.
