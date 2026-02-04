@@ -89,7 +89,14 @@ Modifications were made.
 
 LICENSE & USE
 
-This dataset is shared as a demonstration dataset and is licensed for non-commercial use only.
+The derived building metrics table (building_metrics_copenhagen.csv) is licensed
+under Creative Commons Attribution–NonCommercial 4.0 (CC BY-NC 4.0).
+
+Building footprint geometry and any source-derived vector data included in this
+repository are licensed separately under Creative Commons Attribution 4.0
+(CC BY 4.0), according to the original data providers.
+
+See the LICENSE file for full details.
 
 You are welcome to explore the data, run analyses, and build examples or visualisations from it. Any public use should include appropriate attribution.
 
@@ -99,13 +106,6 @@ Buildings with fewer than 30 LiDAR points within the footprint were excluded fro
 
 Attribution:
 Surla, M. (2026). Copenhagen Building LiDAR Metrics.
-
-License:
-Creative Commons Attribution–NonCommercial (CC BY-NC)
-
-The Creative Commons Attribution–NonCommercial (CC BY-NC 4.0) license applies only to the derived building metrics table provided as building_metrics_copenhagen.csv.
-
-Any building footprint geometry or source-derived vector data included in this record is licensed separately under Creative Commons Attribution 4.0 (CC BY 4.0), as specified in the SOURCE DATA section.
 
 
 DISCLAIMER 
